@@ -1,0 +1,3 @@
+Python is a popular, beginner-friendly programming language created by Guido van Rossum in 1991, prized for its simple, English-like readability.
+• How it works: It is an interpreted, dynamically typed language that uses indentation instead of curly braces to structure code, making it faster to write and debug.
+• What it's used for: It dominates AI and data science, powers web backends (Django, Flask), and is the go-to tool for task automation and scripting.
